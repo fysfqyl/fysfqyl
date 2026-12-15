@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="276" viewBox="0 0 860 276" role="img" aria-labelledby="bentoTitle bentoDesc">
+  <title id="bentoTitle">About Maple, Core Tech Stack and Focus Areas</title>
+  <desc id="bentoDesc">Apple-style snow white Bento Grid showcasing Maple's bio, Python/Vue/HTML5/CSS3 stack, and AI focus areas.</desc>
+  <defs>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FAFBFD"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .font-sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    }
+    .font-mono {
+      font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
+    }
+    .status-pulse {
+      transform-origin: 42px 231px;
+      animation: pulseDot 2.4s ease-in-out infinite;
+    }
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 0.75; }
+      50% { transform: scale(2.1); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .status-pulse { animation: none !important; }
+    }
+  </style>
+
+  <!-- 卡片 1（左侧主卡）：关于我 -->
+  <g>
+    <rect x="4" y="4" width="468" height="268" rx="18" fill="url(#cardGrad)" stroke="#E4E7EC" stroke-width="1.2"/>
+
+    <!-- 眉标：线性用户/羽翼图标 + 01 / ABOUT ME -->
+    <g transform="translate(26, 22)" fill="none" stroke="#E11D48" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="7" cy="4.5" r="2.8"/>
+      <path d="M2 12.8C2.6 10.2 4.6 9 7 9C9.4 9 11.4 10.2 12 12.8"/>
+    </g>
+    <text x="48" y="33" class="font-mono" font-size="11" font-weight="600" letter-spacing="1.2" fill="#71717A">01 / ABOUT ME</text>
+
+    <!-- 标题 -->
+    <text x="26" y="68" class="font-sans" font-size="18.5" font-weight="700" fill="#09090B">把 AI 灵感，打磨成触手可及的交互体验</text>
+
+    <!-- 精致分隔线 -->
+    <rect x="26" y="82" width="44" height="2.2" rx="1.1" fill="url(#accentBar)"/>
+    <line x1="76" y1="83.1" x2="446" y2="83.1" stroke="#F1F5F9" stroke-width="1"/>
+
+    <!-- 三行精炼要点（统一矢量节点，零 Emoji） -->
+    <g class="font-sans" font-size="13.5" fill="#3F3F46">
+      <circle cx="32" cy="111" r="2.8" fill="#E11D48"/>
+      <text x="46" y="115.5">聚焦 <tspan font-weight="600" fill="#09090B">AI 应用落地</tspan>、Prompt 编排与 Agent 智能工作流</text>
+
+      <circle cx="32" cy="145" r="2.8" fill="#3776AB"/>
+      <text x="46" y="149.5">以 <tspan font-weight="600" fill="#09090B">Python</tspan> 驱动智能逻辑，以 <tspan font-weight="600" fill="#09090B">Vue</tspan> 雕琢轻盈前端界面</text>
+
+      <circle cx="32" cy="179" r="2.8" fill="#64748B"/>
+      <text x="46" y="183.5">偏爱洁净克制的雪白设计语言，追求清晰秩序与流畅质感</text>
+    </g>
+
+    <!-- 底部状态内嵌条 -->
+    <rect x="24" y="212" width="428" height="38" rx="11" fill="#F8FAFC" stroke="#EEF2F6" stroke-width="1"/>
+    <circle class="status-pulse" cx="42" cy="231" r="3.6" fill="#34D399"/>
+    <circle cx="42" cy="231" r="3.5" fill="#10B981"/>
+    <text x="56" y="235" class="font-mono" font-size="11.5" font-weight="600" fill="#71717A">NOW<tspan dx="8" class="font-sans" font-size="12.5" font-weight="500" fill="#27272A">持续探索大模型应用与极简 Web 工具</tspan></text>
+  </g>
+
+  <!-- 卡片 2（右上卡）：核心技术栈 2x2 矩阵 -->
+  <g>
+    <rect x="488" y="4" width="368" height="126" rx="18" fill="url(#cardGrad)" stroke="#E4E7EC" stroke-width="1.2"/>
+
+    <!-- 眉标：线性图层图标 -->
+    <g transform="translate(510, 20)" fill="none" stroke="#3776AB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polygon points="7 1.5 13 4.8 7 8 1 4.8 7 1.5"/>
+      <polyline points="1 8 7 11.2 13 8"/>
+      <polyline points="1 11 7 14.2 13 11"/>
+    </g>
+    <text x="532" y="31" class="font-mono" font-size="11" font-weight="600" letter-spacing="1.2" fill="#71717A">02 / CORE STACK</text>
+
+    <!-- 2x2 雪白技术芯片 -->
+    <!-- Python -->
+    <rect x="510" y="44" width="156" height="32" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="524" cy="60" r="4" fill="#3776AB"/>
+    <text x="535" y="64" class="font-sans" font-size="13" font-weight="600" fill="#09090B">Python</text>
+    <text x="655" y="63.5" text-anchor="end" class="font-mono" font-size="10" fill="#71717A">AI · Logic</text>
+
+    <!-- Vue.js -->
+    <rect x="678" y="44" width="156" height="32" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="692" cy="60" r="4" fill="#41B883"/>
+    <text x="703" y="64" class="font-sans" font-size="13" font-weight="600" fill="#09090B">Vue.js</text>
+    <text x="823" y="63.5" text-anchor="end" class="font-mono" font-size="10" fill="#71717A">Reactive UI</text>
+
+    <!-- HTML5 -->
+    <rect x="510" y="84" width="156" height="32" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="524" cy="100" r="4" fill="#E34F26"/>
+    <text x="535" y="104" class="font-sans" font-size="13" font-weight="600" fill="#09090B">HTML5</text>
+    <text x="655" y="103.5" text-anchor="end" class="font-mono" font-size="10" fill="#71717A">Semantic</text>
+
+    <!-- CSS3 -->
+    <rect x="678" y="84" width="156" height="32" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="692" cy="100" r="4" fill="#2563EB"/>
+    <text x="703" y="104" class="font-sans" font-size="13" font-weight="600" fill="#09090B">CSS3</text>
+    <text x="823" y="103.5" text-anchor="end" class="font-mono" font-size="10" fill="#71717A">Visual UI</text>
+  </g>
+
+  <!-- 卡片 3（右下卡）：探索方向 -->
+  <g>
+    <rect x="488" y="146" width="368" height="126" rx="18" fill="url(#cardGrad)" stroke="#E4E7EC" stroke-width="1.2"/>
+
+    <!-- 眉标：线性罗盘图标 -->
+    <g transform="translate(510, 162)" fill="none" stroke="#E11D48" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="7" cy="7" r="5.8"/>
+      <polygon points="9.4 4.6 8.2 8.2 4.6 9.4 5.8 5.8 9.4 4.6"/>
+    </g>
+    <text x="532" y="173" class="font-mono" font-size="11" font-weight="600" letter-spacing="1.2" fill="#71717A">03 / FOCUS AREAS</text>
+
+    <!-- Row 1 -->
+    <text x="510" y="199" class="font-sans" font-size="13" font-weight="500" fill="#18181B">AI Agent &amp; Prompt Workflows</text>
+    <rect x="762" y="185" width="72" height="20" rx="10" fill="#FFF1F2" stroke="#FECDD3" stroke-width="0.8"/>
+    <text x="798" y="198.5" text-anchor="middle" class="font-mono" font-size="10" font-weight="600" fill="#E11D48">Exploring</text>
+
+    <!-- Row 2 -->
+    <text x="510" y="226" class="font-sans" font-size="13" font-weight="500" fill="#18181B">Python Tools &amp; Automation</text>
+    <rect x="762" y="212" width="72" height="20" rx="10" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="0.8"/>
+    <text x="798" y="225.5" text-anchor="middle" class="font-mono" font-size="10" font-weight="600" fill="#2563EB">Building</text>
+
+    <!-- Row 3 -->
+    <text x="510" y="253" class="font-sans" font-size="13" font-weight="500" fill="#18181B">Minimalist Vue Interfaces</text>
+    <rect x="762" y="239" width="72" height="20" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="0.8"/>
+    <text x="798" y="252.5" text-anchor="middle" class="font-mono" font-size="10" font-weight="600" fill="#059669">Crafting</text>
+  </g>
+</svg>

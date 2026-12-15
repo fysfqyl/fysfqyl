@@ -1,89 +1,65 @@
-<!-- 顶部动态渐变波浪 Banner -->
+<!-- Snow White Minimalism × Bento Grid · Designed with UI/UX Pro Max -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF512F,50:DD2476,100:6A11CB&height=220&section=header&text=Maple%20%C2%B7%20fysfqyl&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20Application%20Enthusiast%20%7C%20Python%20%C2%B7%20Vue%20Builder&descAlignY=62&descSize=18" />
+  <img width="100%" src="./assets/hero-snow.svg" alt="Maple (fysfqyl) - AI Application Enthusiast" />
 </div>
 
-<!-- 动态打字机效果 -->
 <div align="center">
   <a href="https://github.com/fysfqyl">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF4B6E&center=true&vCenter=true&width=680&lines=Hello+World!+I'm+%E6%9E%AB%E5%8F%B6+(Maple)+%F0%9F%8D%81;AI+Application+Enthusiast+%C2%B7+Explorer+%F0%9F%A4%96;Building+cool+things+with+Python+%2F+Vue+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=64748B&center=true&vCenter=true&width=680&height=34&lines=Simplicity+is+the+ultimate+sophistication.;Exploring+AI+applications+with+Python+%2F+Vue.;Clean+code%2C+clear+thinking%2C+snow+white+aesthetics." alt="Typing Quote" />
   </a>
 </div>
 
-<!-- 个人标签徽章 -->
 <div align="center">
-  <img src="https://img.shields.io/badge/AI-Application%20Enthusiast-FF4B6E?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-LLM%20%2F%20Web%20Apps-6A11CB?style=for-the-badge&logo=sparkles&logoColor=white" />
-  <img src="https://komarev.com/ghpvc/?username=fysfqyl&label=Profile%20Views&color=DD2476&style=for-the-badge" alt="Profile Views" />
-</div>
-
-<br/>
-
-## 🍁 关于我 · About Me
-
-- 👋 你好，我是 **枫叶（fysfqyl）**，一名热衷于把创意落地的 **AI 应用爱好者**
-- 🤖 持续探索 **AI 应用开发、Prompt / Agent 工作流** 与各类有趣的智能工具
-- 💻 擅长用 **Python** 驱动核心逻辑与 AI 能力，用 **Vue + HTML + CSS** 打造好看好用的交互界面
-- 🌱 保持好奇心，乐于折腾新技术，欢迎一起交流 AI 应用与前端/全栈奇思妙想！
-
----
-
-## 🛠️ 技术栈 · Tech Stack
-
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,vue,html,css&theme=dark" />
-  </a>
+  <img width="100%" src="./assets/bento-profile.svg" alt="About Maple, Core Tech Stack and Focus Areas" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img width="100%" src="./assets/section-stats.svg" alt="数据概览 GitHub Analytics" />
 </div>
 
----
+<br/>
 
-## 📊 GitHub 数据看板 · Stats
-
-<!-- 由 GitHub Actions 自动生成并托管在仓库内，告别第三方 402 限流 -->
+<!-- 纯雪白数据看板（本地托管，告别第三方 402 限流） -->
 <div align="center">
-  <img src="./profile-summary-card-output/radical/0-profile-details.svg" width="95%" />
+  <img width="96%" src="./profile-summary-card-output/default/0-profile-details.svg" alt="GitHub Profile Details" />
 </div>
 
 <div align="center">
-  <img src="./profile-summary-card-output/radical/3-stats.svg" width="47%" />
-  <img src="./profile-summary-card-output/radical/1-repos-per-language.svg" width="47%" />
+  <img width="47.5%" src="./profile-summary-card-output/default/3-stats.svg" alt="GitHub Stats" />
+  <img width="47.5%" src="./profile-summary-card-output/default/1-repos-per-language.svg" alt="Top Languages by Repo" />
 </div>
 
 <div align="center">
-  <img src="./profile-summary-card-output/radical/2-most-commit-language.svg" width="47%" />
-  <img src="./profile-summary-card-output/radical/4-productive-time.svg" width="47%" />
+  <img width="47.5%" src="./profile-summary-card-output/default/2-most-commit-language.svg" alt="Top Languages by Commit" />
+  <img width="47.5%" src="./profile-summary-card-output/default/4-productive-time.svg" alt="Productive Time" />
+</div>
+
+<br/>
+
+<!-- 纯雪白红枫定制连续提交统计 -->
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=fysfqyl&background=FFFFFF&border=E4E7EC&stroke=E4E7EC&ring=E11D48&fire=E11D48&currStreakNum=09090B&sideNums=09090B&currStreakLabel=E11D48&sideLabels=52525B&dates=71717A&border_radius=12" alt="GitHub Streak Stats" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=fysfqyl&theme=radical&hide_border=true&background=0D1117" />
+  <img width="100%" src="./assets/section-snake.svg" alt="贡献轨迹 Contribution Snake" />
 </div>
 
----
-
-## 🐍 贡献图贪吃蛇 · Contribution Snake
-
-<!-- 自动适配 GitHub 深色 / 浅色模式 -->
+<!-- 清透雪白贡献图贪吃蛇动画 -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fysfqyl/fysfqyl/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fysfqyl/fysfqyl/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/fysfqyl/fysfqyl/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fysfqyl/fysfqyl/output/github-contribution-grid-snake-dark.svg" />
+    <img width="98%" alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/fysfqyl/fysfqyl/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
 
-<!-- 底部动态波浪收尾 -->
+<br/>
+
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:DD2476,100:FF512F&height=120&section=footer" />
+  <img width="100%" src="./assets/footer-snow.svg" alt="Stay curious, build with clarity" />
 </div>

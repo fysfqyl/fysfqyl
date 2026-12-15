@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="44" viewBox="0 0 860 44" role="img" aria-label="数据概览 GitHub Analytics">
+  <defs>
+    <linearGradient id="lineFadeStats" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E4E7EC"/>
+      <stop offset="80%" stop-color="#E4E7EC" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#E4E7EC" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+    .font-mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- 雪白标题胶囊（兼顾浅色与深色模式下的 AAA 对比度） -->
+  <rect x="4" y="5" width="256" height="34" rx="12" fill="#FFFFFF" stroke="#E4E7EC" stroke-width="1"/>
+  <g transform="translate(17, 15)" fill="none" stroke="#E11D48" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <line x1="2" y1="12" x2="2" y2="8"/>
+    <line x1="7" y1="12" x2="7" y2="2"/>
+    <line x1="12" y1="12" x2="12" y2="5"/>
+  </g>
+  <text x="40" y="26.5" class="font-sans" font-size="14.5" font-weight="700" fill="#09090B">数据概览<tspan dx="10" class="font-mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#71717A">GITHUB ANALYTICS</tspan></text>
+
+  <!-- 渐隐银灰发丝分割线 -->
+  <line x1="274" y1="22" x2="856" y2="22" stroke="url(#lineFadeStats)" stroke-width="1.2"/>
+</svg>

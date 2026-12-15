@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="280" viewBox="0 0 860 280" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Maple (fysfqyl) - AI Application Enthusiast</title>
+  <desc id="heroDesc">Snow white minimalist hero banner for Maple (fysfqyl), AI Application Enthusiast building with Python and Vue.</desc>
+  <defs>
+    <!-- 纯雪白微霜渐变底色 -->
+    <linearGradient id="snowCanvas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#FCFDFF"/>
+      <stop offset="100%" stop-color="#F6F8FB"/>
+    </linearGradient>
+
+    <!-- 右侧极淡冰蓝雪境光晕 -->
+    <radialGradient id="frostGlowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#DBEAFE" stop-opacity="0.72"/>
+      <stop offset="60%" stop-color="#EFF6FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- 右下极淡初雪绯红光晕 -->
+    <radialGradient id="frostGlowMaple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE4E6" stop-opacity="0.75"/>
+      <stop offset="60%" stop-color="#FFF1F2" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- 枫叶品牌丹红渐变 -->
+    <linearGradient id="mapleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="55%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#BE123C"/>
+    </linearGradient>
+
+    <!-- 雪白玻璃圆盘渐变 -->
+    <linearGradient id="discGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+
+    <!-- 极细瑞士点阵网格 -->
+    <pattern id="swissDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#CBD5E1" opacity="0.45"/>
+    </pattern>
+
+    <!-- 点阵渐隐遮罩 -->
+    <radialGradient id="dotMaskGrad" cx="72%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </radialGradient>
+    <mask id="dotFadeMask">
+      <rect x="4" y="4" width="852" height="272" rx="22" fill="url(#dotMaskGrad)"/>
+    </mask>
+
+    <!-- 卡片裁切区 -->
+    <clipPath id="heroClip">
+      <rect x="4" y="4" width="852" height="272" rx="22"/>
+    </clipPath>
+
+    <!-- 精致柔和投影（遵循 Apple Snow UI 浅投影美学） -->
+    <filter id="discShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.07"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#E11D48" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <style>
+    .font-sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    }
+    .font-mono {
+      font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
+    }
+    .orbit-cw {
+      transform-origin: 695px 140px;
+      animation: spinCW 54s linear infinite;
+    }
+    .orbit-ccw {
+      transform-origin: 695px 140px;
+      animation: spinCCW 36s linear infinite;
+    }
+    .maple-float {
+      animation: floatY 5.2s ease-in-out infinite;
+    }
+    .glow-breathe {
+      animation: breathe 8s ease-in-out infinite;
+    }
+    .pulse-ring {
+      transform-origin: 64px 52px;
+      animation: ping 2.6s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+    .snow-1 { animation: snowDrift 9s ease-in-out infinite; }
+    .snow-2 { animation: snowDrift 11s ease-in-out 2s infinite; }
+    .snow-3 { animation: snowDrift 10s ease-in-out 4.5s infinite; }
+    .snow-4 { animation: snowDrift 12s ease-in-out 1.2s infinite; }
+
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.78; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.04); }
+    }
+    @keyframes ping {
+      0% { transform: scale(1); opacity: 0.75; }
+      75%, 100% { transform: scale(2.4); opacity: 0; }
+    }
+    @keyframes snowDrift {
+      0% { transform: translate(0px, -14px); opacity: 0; }
+      20% { opacity: 0.85; }
+      80% { opacity: 0.7; }
+      100% { transform: translate(-10px, 26px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .orbit-cw, .orbit-ccw, .maple-float, .glow-breathe, .pulse-ring,
+      .snow-1, .snow-2, .snow-3, .snow-4 {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <!-- 主雪白画布容器 -->
+  <rect x="4" y="4" width="852" height="272" rx="22" fill="url(#snowCanvas)" stroke="#E4E7EC" stroke-width="1.2"/>
+
+  <!-- 裁切内层背景氛围与点阵 -->
+  <g clip-path="url(#heroClip)">
+    <!-- 瑞士极简点阵背景 -->
+    <rect x="4" y="4" width="852" height="272" fill="url(#swissDots)" mask="url(#dotFadeMask)"/>
+
+    <!-- 柔和冰川蓝与红枫雾光 -->
+    <g class="glow-breathe" style="transform-origin: 700px 130px;">
+      <ellipse cx="708" cy="96" rx="210" ry="155" fill="url(#frostGlowBlue)"/>
+      <ellipse cx="660" cy="212" rx="185" ry="125" fill="url(#frostGlowMaple)"/>
+    </g>
+
+    <!-- 顶部极细高光折射条 -->
+    <line x1="28" y1="5.2" x2="832" y2="5.2" stroke="#FFFFFF" stroke-width="1.2" opacity="0.9"/>
+
+    <!-- 右侧飘雪微粒 -->
+    <g aria-hidden="true">
+      <circle class="snow-1" cx="590" cy="72" r="2.2" fill="#94A3B8"/>
+      <circle class="snow-2" cx="792" cy="64" r="2.6" fill="#FDA4AF"/>
+      <circle class="snow-3" cx="622" cy="212" r="1.8" fill="#93C5FD"/>
+      <circle class="snow-4" cx="776" cy="204" r="2.1" fill="#CBD5E1"/>
+    </g>
+  </g>
+
+  <!-- 左侧黄金排版内容区 -->
+  <g>
+    <!-- 状态胶囊 -->
+    <rect x="48" y="38" width="308" height="28" rx="14" fill="#FFFFFF" stroke="#E4E7EC" stroke-width="1"/>
+    <circle class="pulse-ring" cx="64" cy="52" r="4" fill="#FB7185"/>
+    <circle cx="64" cy="52" r="3.5" fill="#E11D48"/>
+    <text x="78" y="56" class="font-mono" font-size="11" font-weight="600" letter-spacing="0.6" fill="#52525B">AI APPLICATION ENTHUSIAST · @FYSFQYL</text>
+
+    <!-- 主标题（单 text + tspan 保证跨平台零错位） -->
+    <text x="48" y="124" class="font-sans" font-size="44" font-weight="700" letter-spacing="-1.2" fill="#09090B">Maple<tspan dx="12" font-size="32" font-weight="300" fill="#CBD5E1">/</tspan><tspan dx="12" font-size="38" font-weight="600" letter-spacing="0" fill="#E11D48">枫叶</tspan></text>
+
+    <!-- 副标题中英双层排版 -->
+    <text x="48" y="160" class="font-sans" font-size="15.5" font-weight="500" fill="#3F3F46">在纯粹的留白与秩序里，用 Python 与 Vue 构建优雅的 AI 应用。</text>
+    <text x="48" y="185" class="font-sans" font-size="13" font-weight="400" fill="#71717A">Crafting intelligent workflows, prompt tools &amp; clean interactive web apps.</text>
+
+    <!-- 底部 3 枚雪白极简胶囊标签（统一 1.5px 矢量图标，零 Emoji） -->
+    <g transform="translate(48, 212)">
+      <!-- Chip 1: LLM & Agent -->
+      <rect x="0" y="0" width="136" height="32" rx="16" fill="#FFFFFF" stroke="#E4E7EC" stroke-width="1"/>
+      <g transform="translate(13, 9)" fill="none" stroke="#E11D48" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M7 1.5L8.6 5.4L12.5 7L8.6 8.6L7 12.5L5.4 8.6L1.5 7L5.4 5.4L7 1.5Z"/>
+      </g>
+      <text x="34" y="20.5" class="font-sans" font-size="12.5" font-weight="600" fill="#18181B">LLM &amp; Agent</text>
+
+      <!-- Chip 2: Python · Vue -->
+      <rect x="148" y="0" width="136" height="32" rx="16" fill="#FFFFFF" stroke="#E4E7EC" stroke-width="1"/>
+      <g transform="translate(161, 9)" fill="none" stroke="#3776AB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="4.5 4 1.5 7 4.5 10"/>
+        <polyline points="9.5 4 12.5 7 9.5 10"/>
+        <line x1="7.8" y1="2.5" x2="6.2" y2="11.5"/>
+      </g>
+      <text x="182" y="20.5" class="font-sans" font-size="12.5" font-weight="600" fill="#18181B">Python · Vue</text>
+
+      <!-- Chip 3: HTML · CSS -->
+      <rect x="296" y="0" width="134" height="32" rx="16" fill="#FFFFFF" stroke="#E4E7EC" stroke-width="1"/>
+      <g transform="translate(309, 9)" fill="none" stroke="#059669" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2" y="2" width="10" height="10" rx="2.5"/>
+        <line x1="2" y1="6" x2="12" y2="6"/>
+        <line x1="6" y1="6" x2="6" y2="12"/>
+      </g>
+      <text x="330" y="20.5" class="font-sans" font-size="12.5" font-weight="600" fill="#18181B">HTML · CSS</text>
+    </g>
+  </g>
+
+  <!-- 右侧雪境冰晶轨道 & 悬浮红枫徽标 -->
+  <g aria-hidden="true">
+    <!-- 外层旋转冰晶虚线轨道 -->
+    <g class="orbit-cw">
+      <circle cx="695" cy="140" r="98" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3 7" opacity="0.85"/>
+      <circle cx="695" cy="42" r="3.5" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.5"/>
+      <circle cx="793" cy="140" r="2.8" fill="#93C5FD"/>
+    </g>
+
+    <!-- 内层逆向旋转轨道 -->
+    <g class="orbit-ccw">
+      <circle cx="695" cy="140" r="71" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="633" cy="175" r="3" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+      <circle cx="757" cy="105" r="2.5" fill="#FDA4AF"/>
+    </g>
+
+    <!-- 中心悬浮雪白圆盘 + 精雕矢量枫叶 -->
+    <g class="maple-float">
+      <circle cx="695" cy="140" r="46" fill="url(#discGrad)" stroke="#FFFFFF" stroke-width="2" filter="url(#discShadow)"/>
+      <circle cx="695" cy="140" r="45.5" fill="none" stroke="#E4E7EC" stroke-width="1"/>
+
+      <!-- 居中精美红枫叶剪影（基准中心 695, 140） -->
+      <g transform="translate(695, 140) scale(1.12)">
+        <path d="M 0,-23 L 4,-12 L 10,-15 L 8,-6 L 20,-9 L 15,-2 L 22,2 L 12,7 L 14,12 L 3,10 L 1.4,21 L -1.4,21 L -3,10 L -14,12 L -12,7 L -22,2 L -15,-2 L -20,-9 L -8,-6 L -10,-15 L -4,-12 Z" fill="url(#mapleGrad)"/>
+        <!-- 细腻留白叶脉 -->
+        <path d="M 0,10 L 0,-12 M 0,4 L 9,-1 M 0,4 L -9,-1" fill="none" stroke="#FFFFFF" stroke-width="1.15" stroke-linecap="round" opacity="0.72"/>
+      </g>
+    </g>
+  </g>
+</svg>
