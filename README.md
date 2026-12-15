@@ -49,22 +49,25 @@
 
 ## 📊 GitHub 数据看板 · Stats
 
+<!-- 由 GitHub Actions 自动生成并托管在仓库内，告别第三方 402 限流 -->
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=fysfqyl&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fysfqyl&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" />
+  <img src="./profile-summary-card-output/radical/0-profile-details.svg" width="95%" />
+</div>
+
+<div align="center">
+  <img src="./profile-summary-card-output/radical/3-stats.svg" width="47%" />
+  <img src="./profile-summary-card-output/radical/1-repos-per-language.svg" width="47%" />
+</div>
+
+<div align="center">
+  <img src="./profile-summary-card-output/radical/2-most-commit-language.svg" width="47%" />
+  <img src="./profile-summary-card-output/radical/4-productive-time.svg" width="47%" />
 </div>
 
 <br/>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=fysfqyl&theme=radical&hide_border=true&background=0D1117" />
-</div>
-
-<br/>
-
-<!-- 活跃度动态折线图 -->
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=fysfqyl&theme=react-dark&bg_color=0D1117&color=FF4B6E&line=A9FEF7&point=FE428E&area=true&hide_border=true" />
 </div>
 
 ---
