@@ -1,19 +1,19 @@
 <!-- 顶部动态渐变波浪 Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF512F,50:DD2476,100:6A11CB&height=220&section=header&text=Maple%20%C2%B7%20fysfqyl&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20Application%20Enthusiast%20%7C%20Python%20%26%20Vue%20Builder&descAlignY=62&descSize=18" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF512F,50:DD2476,100:6A11CB&height=220&section=header&text=Maple%20%C2%B7%20fysfqyl&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20Application%20Enthusiast%20%7C%20Python%20%C2%B7%20Vue%20Builder&descAlignY=62&descSize=18" />
 </div>
 
 <!-- 动态打字机效果 -->
 <div align="center">
   <a href="https://github.com/fysfqyl">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF4B6E&center=true&vCenter=true&width=680&lines=Hello+World!+I'm+%E6%9E%AB%E5%8F%B6+(Maple)+%F0%9F%8D%81;AI+Application+Enthusiast+%26+Explorer+%F0%9F%A4%96;Building+cool+things+with+Python+%26+Vue+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF4B6E&center=true&vCenter=true&width=680&lines=Hello+World!+I'm+%E6%9E%AB%E5%8F%B6+(Maple)+%F0%9F%8D%81;AI+Application+Enthusiast+%C2%B7+Explorer+%F0%9F%A4%96;Building+cool+things+with+Python+%2F+Vue+%E2%9C%A8" alt="Typing SVG" />
   </a>
 </div>
 
 <!-- 个人标签徽章 -->
 <div align="center">
   <img src="https://img.shields.io/badge/AI-Application%20Enthusiast-FF4B6E?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-LLM%20%26%20Web%20Apps-6A11CB?style=for-the-badge&logo=sparkles&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-LLM%20%2F%20Web%20Apps-6A11CB?style=for-the-badge&logo=sparkles&logoColor=white" />
   <img src="https://komarev.com/ghpvc/?username=fysfqyl&label=Profile%20Views&color=DD2476&style=for-the-badge" alt="Profile Views" />
 </div>
 
