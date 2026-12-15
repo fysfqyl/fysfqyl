@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="376" viewBox="0 0 860 376" role="img" aria-labelledby="t d">
+  <title id="t">GitHub 数据概览 · @fysfqyl</title>
+  <desc id="d">过去一年 66 次贡献，当前连续 2 天，58 次提交，获得 0 颗星。</desc>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FAFBFD"/>
+    </linearGradient>
+    <linearGradient id="barFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#FECDD3"/>
+    </linearGradient>
+    <linearGradient id="barPeak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BE123C"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
+    .rise { animation: rise 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+    .grow { transform-box: fill-box; transform-origin: 50% 100%; animation: grow 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+    .pop { animation: fade 0.5s ease-out 1.6s both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .rise, .grow, .pop { animation: none !important; }
+    }
+    
+  </style>
+
+  <g class="rise" style="animation-delay:0.05s">
+    <rect x="4" y="4" width="201" height="104" rx="16" fill="url(#card)" stroke="#E4E7EC" stroke-width="1.2"/>
+    <rect x="159" y="20" width="28" height="28" rx="9" fill="#FFF1F2"/>
+    <g transform="translate(166,27)" fill="none" stroke="#E11D48" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="2.5" width="11" height="10" rx="2.2"/><line x1="1.5" y1="6" x2="12.5" y2="6"/><line x1="4.6" y1="1" x2="4.6" y2="3.8"/><line x1="9.4" y1="1" x2="9.4" y2="3.8"/></g>
+    <text x="24" y="35" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#71717A">CONTRIBUTIONS</text>
+    <text x="24" y="74" class="sans" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#09090B">66</text>
+    <text x="24" y="96" class="sans" font-size="11.5" fill="#71717A">过去一年公开贡献</text>
+  </g>
+  <g class="rise" style="animation-delay:0.12s">
+    <rect x="221" y="4" width="201" height="104" rx="16" fill="url(#card)" stroke="#E4E7EC" stroke-width="1.2"/>
+    <rect x="376" y="20" width="28" height="28" rx="9" fill="#FFF7ED"/>
+    <g transform="translate(383,27)" fill="none" stroke="#EA580C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 1.2C7.7 3.7 10.9 5.1 10.9 8.7A3.9 3.9 0 0 1 3.1 8.7C3.1 6.6 4.3 5.6 5 4.4C5.4 5.6 6 6.2 6.8 6.4C6.6 4.6 6.6 2.8 7 1.2Z"/></g>
+    <text x="241" y="35" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#71717A">CURRENT STREAK</text>
+    <text x="241" y="74" class="sans" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#09090B">2<tspan dx="5" font-size="13" font-weight="500" fill="#71717A" letter-spacing="0">天</tspan></text>
+    <text x="241" y="96" class="sans" font-size="11.5" fill="#71717A">最长连续 2 天</text>
+  </g>
+  <g class="rise" style="animation-delay:0.19s">
+    <rect x="438" y="4" width="201" height="104" rx="16" fill="url(#card)" stroke="#E4E7EC" stroke-width="1.2"/>
+    <rect x="593" y="20" width="28" height="28" rx="9" fill="#EFF6FF"/>
+    <g transform="translate(600,27)" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="7" r="2.6"/><line x1="0.8" y1="7" x2="4.4" y2="7"/><line x1="9.6" y1="7" x2="13.2" y2="7"/></g>
+    <text x="458" y="35" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#71717A">COMMITS</text>
+    <text x="458" y="74" class="sans" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#09090B">58</text>
+    <text x="458" y="96" class="sans" font-size="11.5" fill="#71717A">PR 1 · Issue 0 · Review 0</text>
+  </g>
+  <g class="rise" style="animation-delay:0.26s">
+    <rect x="655" y="4" width="201" height="104" rx="16" fill="url(#card)" stroke="#E4E7EC" stroke-width="1.2"/>
+    <rect x="810" y="20" width="28" height="28" rx="9" fill="#ECFDF5"/>
+    <g transform="translate(817,27)" fill="none" stroke="#059669" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 2A1.5 1.5 0 0 1 4 0.5h7.5v13H4a1.5 1.5 0 0 1-1.5-1.5V2z"/><path d="M2.5 10.5A1.5 1.5 0 0 1 4 9h7.5"/></g>
+    <text x="675" y="35" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#71717A">PUBLIC REPOS</text>
+    <text x="675" y="74" class="sans" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#09090B">25</text>
+    <text x="675" y="96" class="sans" font-size="11.5" fill="#71717A">Stars 0 · 关注者 1</text>
+  </g>
+
+  <g class="rise" style="animation-delay:0.35s">
+    <rect x="4" y="124" width="532" height="248" rx="18" fill="url(#card)" stroke="#E4E7EC" stroke-width="1.2"/>
+    <g transform="translate(28,146)" fill="none" stroke="#E11D48" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="1 11 5 7 8 9 13 3"/><polyline points="9.5 3 13 3 13 6.5"/></g>
+    <text x="50" y="157" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#71717A">CONTRIBUTION TREND</text>
+    <text x="28" y="184" class="sans" font-size="15.5" font-weight="700" fill="#09090B">近一年每周贡献</text>
+    <rect x="404" y="144" width="108" height="22" rx="11" fill="#F8FAFC" stroke="#EEF2F6"/>
+    <text x="458" y="159" text-anchor="middle" class="mono" font-size="10" fill="#71717A">UPDATED 12-15</text>
+    <line x1="32" y1="328.0" x2="508" y2="328.0" stroke="#EEF2F6" stroke-width="1"/>
+    <line x1="32" y1="272.0" x2="508" y2="272.0" stroke="#EEF2F6" stroke-width="1" stroke-dasharray="3 5"/>
+    <line x1="32" y1="216.0" x2="508" y2="216.0" stroke="#EEF2F6" stroke-width="1" stroke-dasharray="3 5"/>
+    <text x="32" y="208.0" class="mono" font-size="9.5" fill="#94A3B8">MAX 25</text>
+    <g>
+      <rect x="33.7" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="42.7" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="51.7" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="60.6" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="69.6" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="78.6" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="87.6" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="96.6" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="105.6" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="114.5" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="123.5" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="132.5" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="141.5" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="150.5" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="159.4" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="168.4" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="177.4" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="186.4" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="195.4" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="204.3" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="213.3" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="222.3" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="231.3" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="240.3" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="249.3" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="258.2" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="267.2" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="276.2" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="285.2" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="294.2" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="303.1" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="312.1" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="321.1" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="330.1" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="339.1" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="348.0" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="357.0" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect class="grow" style="animation-delay:0.944s" x="366.0" y="323.5" width="5.6" height="4.5" rx="2.8" fill="url(#barFill)"/>
+      <rect x="375.0" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="384.0" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="393.0" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="401.9" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="410.9" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="419.9" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect class="grow" style="animation-delay:1.028s" x="428.9" y="269.8" width="5.6" height="58.2" rx="2.8" fill="url(#barFill)"/>
+      <rect class="grow" style="animation-delay:1.040s" x="437.9" y="216.0" width="5.6" height="112.0" rx="2.8" fill="url(#barPeak)"/>
+      <rect x="446.8" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="455.8" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="464.8" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="473.8" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect x="482.8" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect class="grow" style="animation-delay:1.112s" x="491.7" y="247.4" width="5.6" height="80.6" rx="2.8" fill="url(#barFill)"/>
+      <rect class="grow" style="animation-delay:1.124s" x="500.7" y="287.7" width="5.6" height="40.3" rx="2.8" fill="url(#barFill)"/>
+    </g>
+    <text x="63.4" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Jan</text>
+    <text x="99.4" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Feb</text>
+    <text x="135.3" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Mar</text>
+    <text x="180.2" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Apr</text>
+    <text x="216.1" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">May</text>
+    <text x="261.0" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Jun</text>
+    <text x="296.9" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Jul</text>
+    <text x="332.9" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Aug</text>
+    <text x="377.8" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Sep</text>
+    <text x="413.7" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Oct</text>
+    <text x="449.6" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Nov</text>
+    <text x="494.5" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Dec</text>
+    <g class="pop">
+      <rect x="408.6" y="186.0" width="64" height="20" rx="10" fill="#09090B"/>
+      <text x="440.6" y="199.5" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="#FFFFFF">峰值 25</text>
+    </g>
+  </g>
+
+  <g class="rise" style="animation-delay:0.45s">
+    <rect x="552" y="124" width="304" height="248" rx="18" fill="url(#card)" stroke="#E4E7EC" stroke-width="1.2"/>
+    <g transform="translate(576,146)" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4.5 3.5 1 7 4.5 10.5"/><polyline points="9.5 3.5 13 7 9.5 10.5"/></g>
+    <text x="598" y="157" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#71717A">LANGUAGES</text>
+    <text x="576" y="184" class="sans" font-size="15.5" font-weight="700" fill="#09090B">语言构成</text>
+    <text x="832" y="184" text-anchor="end" class="mono" font-size="9.5" fill="#94A3B8">BY CODE SIZE</text>
+    <clipPath id="barClip"><rect x="576" y="204" width="256" height="10" rx="5"/></clipPath>
+    <g clip-path="url(#barClip)">
+      <rect x="576.0" y="204" width="121.3" height="10" fill="#f1e05a"/>
+      <rect x="696.3" y="204" width="2" height="10" fill="#FFFFFF"/>
+      <rect x="697.3" y="204" width="72.6" height="10" fill="#4F5D95"/>
+      <rect x="768.9" y="204" width="2" height="10" fill="#FFFFFF"/>
+      <rect x="769.9" y="204" width="33.6" height="10" fill="#e34c26"/>
+      <rect x="802.4" y="204" width="2" height="10" fill="#FFFFFF"/>
+      <rect x="803.4" y="204" width="14.1" height="10" fill="#663399"/>
+      <rect x="816.6" y="204" width="2" height="10" fill="#FFFFFF"/>
+      <rect x="817.6" y="204" width="14.4" height="10" fill="#CBD5E1"/>
+    </g>
+    <circle cx="581" cy="240" r="4" fill="#f1e05a"/>
+    <text x="594" y="244" class="sans" font-size="12.5" font-weight="500" fill="#18181B">JavaScript</text>
+    <rect x="688" y="238" width="96" height="4" rx="2" fill="#F1F5F9"/>
+    <rect x="688" y="238" width="96.0" height="4" rx="2" fill="#f1e05a" opacity="0.85"/>
+    <text x="832" y="244" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#52525B">47.4%</text>
+    <circle cx="581" cy="264" r="4" fill="#4F5D95"/>
+    <text x="594" y="268" class="sans" font-size="12.5" font-weight="500" fill="#18181B">PHP</text>
+    <rect x="688" y="262" width="96" height="4" rx="2" fill="#F1F5F9"/>
+    <rect x="688" y="262" width="57.4" height="4" rx="2" fill="#4F5D95" opacity="0.85"/>
+    <text x="832" y="268" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#52525B">28.3%</text>
+    <circle cx="581" cy="288" r="4" fill="#e34c26"/>
+    <text x="594" y="292" class="sans" font-size="12.5" font-weight="500" fill="#18181B">HTML</text>
+    <rect x="688" y="286" width="96" height="4" rx="2" fill="#F1F5F9"/>
+    <rect x="688" y="286" width="26.6" height="4" rx="2" fill="#e34c26" opacity="0.85"/>
+    <text x="832" y="292" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#52525B">13.1%</text>
+    <circle cx="581" cy="312" r="4" fill="#663399"/>
+    <text x="594" y="316" class="sans" font-size="12.5" font-weight="500" fill="#18181B">CSS</text>
+    <rect x="688" y="310" width="96" height="4" rx="2" fill="#F1F5F9"/>
+    <rect x="688" y="310" width="11.2" height="4" rx="2" fill="#663399" opacity="0.85"/>
+    <text x="832" y="316" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#52525B">5.5%</text>
+    <circle cx="581" cy="336" r="4" fill="#CBD5E1"/>
+    <text x="594" y="340" class="sans" font-size="12.5" font-weight="500" fill="#18181B">Other</text>
+    <rect x="688" y="334" width="96" height="4" rx="2" fill="#F1F5F9"/>
+    <rect x="688" y="334" width="11.4" height="4" rx="2" fill="#CBD5E1" opacity="0.85"/>
+    <text x="832" y="340" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#52525B">5.6%</text>
+  </g>
+</svg>
