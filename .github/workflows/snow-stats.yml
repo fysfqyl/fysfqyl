@@ -1,0 +1,42 @@
+name: 更新雪白风格数据看板
+
+on:
+  schedule:
+    # 每天 UTC 00:00（北京时间 08:00）自动更新一次
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_stats.py"
+      - ".github/workflows/snow-stats.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 拉取真实数据并渲染雪白看板 SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_LOGIN: ${{ github.repository_owner }}
+        run: python3 scripts/generate_stats.py --output assets/stats-snow.svg
+
+      - name: 提交并推送最新看板
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-snow.svg
+          if git diff --cached --quiet; then
+            echo "数据看板无变化，跳过提交"
+          else
+            git commit -m "chore: 更新雪白风格 GitHub 数据看板"
+            git push
+          fi

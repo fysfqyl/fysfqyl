@@ -21,26 +21,9 @@
 
 <br/>
 
-<!-- 纯雪白数据看板（本地托管，告别第三方 402 限流） -->
+<!-- 自研「初雪红枫」雪白 Bento 数据看板（GitHub Actions 每日拉取真实数据自动更新） -->
 <div align="center">
-  <img width="96%" src="./profile-summary-card-output/default/0-profile-details.svg" alt="GitHub Profile Details" />
-</div>
-
-<div align="center">
-  <img width="47.5%" src="./profile-summary-card-output/default/3-stats.svg" alt="GitHub Stats" />
-  <img width="47.5%" src="./profile-summary-card-output/default/1-repos-per-language.svg" alt="Top Languages by Repo" />
-</div>
-
-<div align="center">
-  <img width="47.5%" src="./profile-summary-card-output/default/2-most-commit-language.svg" alt="Top Languages by Commit" />
-  <img width="47.5%" src="./profile-summary-card-output/default/4-productive-time.svg" alt="Productive Time" />
-</div>
-
-<br/>
-
-<!-- 纯雪白红枫定制连续提交统计 -->
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=fysfqyl&background=FFFFFF&border=E4E7EC&stroke=E4E7EC&ring=E11D48&fire=E11D48&currStreakNum=09090B&sideNums=09090B&currStreakLabel=E11D48&sideLabels=52525B&dates=71717A&border_radius=12" alt="GitHub Streak Stats" />
+  <img width="100%" src="./assets/stats-snow.svg" alt="GitHub 数据概览" />
 </div>
 
 <br/>
