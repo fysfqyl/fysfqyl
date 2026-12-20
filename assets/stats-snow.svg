@@ -69,7 +69,7 @@
     <text x="50" y="157" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#71717A">CONTRIBUTION TREND</text>
     <text x="28" y="184" class="sans" font-size="15.5" font-weight="700" fill="#09090B">近一年每周贡献</text>
     <rect x="404" y="144" width="108" height="22" rx="11" fill="#F8FAFC" stroke="#EEF2F6"/>
-    <text x="458" y="159" text-anchor="middle" class="mono" font-size="10" fill="#71717A">UPDATED 12-19</text>
+    <text x="458" y="159" text-anchor="middle" class="mono" font-size="10" fill="#71717A">UPDATED 12-20</text>
     <line x1="32" y1="328.0" x2="508" y2="328.0" stroke="#EEF2F6" stroke-width="1"/>
     <line x1="32" y1="272.0" x2="508" y2="272.0" stroke="#EEF2F6" stroke-width="1" stroke-dasharray="3 5"/>
     <line x1="32" y1="216.0" x2="508" y2="216.0" stroke="#EEF2F6" stroke-width="1" stroke-dasharray="3 5"/>
@@ -111,39 +111,39 @@
       <rect x="330.1" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
       <rect x="339.1" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
       <rect x="348.0" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
-      <rect x="357.0" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
-      <rect class="grow" style="animation-delay:0.944s" x="366.0" y="323.5" width="5.6" height="4.5" rx="2.8" fill="url(#barFill)"/>
+      <rect class="grow" style="animation-delay:0.932s" x="357.0" y="323.5" width="5.6" height="4.5" rx="2.8" fill="url(#barFill)"/>
+      <rect x="366.0" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
       <rect x="375.0" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
       <rect x="384.0" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
       <rect x="393.0" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
       <rect x="401.9" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
       <rect x="410.9" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
-      <rect x="419.9" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
-      <rect class="grow" style="animation-delay:1.028s" x="428.9" y="269.8" width="5.6" height="58.2" rx="2.8" fill="url(#barFill)"/>
-      <rect class="grow" style="animation-delay:1.040s" x="437.9" y="216.0" width="5.6" height="112.0" rx="2.8" fill="url(#barPeak)"/>
+      <rect class="grow" style="animation-delay:1.016s" x="419.9" y="269.8" width="5.6" height="58.2" rx="2.8" fill="url(#barFill)"/>
+      <rect class="grow" style="animation-delay:1.028s" x="428.9" y="216.0" width="5.6" height="112.0" rx="2.8" fill="url(#barPeak)"/>
+      <rect x="437.9" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
       <rect x="446.8" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
       <rect x="455.8" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
       <rect x="464.8" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
       <rect x="473.8" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
-      <rect x="482.8" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
-      <rect class="grow" style="animation-delay:1.112s" x="491.7" y="247.4" width="5.6" height="80.6" rx="2.8" fill="url(#barFill)"/>
-      <rect class="grow" style="animation-delay:1.124s" x="500.7" y="283.2" width="5.6" height="44.8" rx="2.8" fill="url(#barFill)"/>
+      <rect class="grow" style="animation-delay:1.100s" x="482.8" y="247.4" width="5.6" height="80.6" rx="2.8" fill="url(#barFill)"/>
+      <rect class="grow" style="animation-delay:1.112s" x="491.7" y="283.2" width="5.6" height="44.8" rx="2.8" fill="url(#barFill)"/>
+      <rect x="500.7" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
     </g>
-    <text x="63.4" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Jan</text>
-    <text x="99.4" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Feb</text>
-    <text x="135.3" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Mar</text>
-    <text x="180.2" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Apr</text>
-    <text x="216.1" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">May</text>
-    <text x="261.0" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Jun</text>
-    <text x="296.9" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Jul</text>
-    <text x="332.9" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Aug</text>
-    <text x="377.8" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Sep</text>
-    <text x="413.7" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Oct</text>
-    <text x="449.6" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Nov</text>
-    <text x="494.5" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Dec</text>
+    <text x="54.5" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Jan</text>
+    <text x="90.4" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Feb</text>
+    <text x="126.3" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Mar</text>
+    <text x="171.2" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Apr</text>
+    <text x="207.1" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">May</text>
+    <text x="252.0" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Jun</text>
+    <text x="288.0" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Jul</text>
+    <text x="323.9" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Aug</text>
+    <text x="368.8" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Sep</text>
+    <text x="404.7" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Oct</text>
+    <text x="440.6" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Nov</text>
+    <text x="485.5" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Dec</text>
     <g class="pop">
-      <rect x="408.6" y="186.0" width="64" height="20" rx="10" fill="#09090B"/>
-      <text x="440.6" y="199.5" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="#FFFFFF">峰值 25</text>
+      <rect x="399.7" y="186.0" width="64" height="20" rx="10" fill="#09090B"/>
+      <text x="431.7" y="199.5" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="#FFFFFF">峰值 25</text>
     </g>
   </g>
 
