@@ -69,7 +69,7 @@
     <text x="50" y="157" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#71717A">CONTRIBUTION TREND</text>
     <text x="28" y="184" class="sans" font-size="15.5" font-weight="700" fill="#09090B">近一年每周贡献</text>
     <rect x="404" y="144" width="108" height="22" rx="11" fill="#F8FAFC" stroke="#EEF2F6"/>
-    <text x="458" y="159" text-anchor="middle" class="mono" font-size="10" fill="#71717A">UPDATED 12-20</text>
+    <text x="458" y="159" text-anchor="middle" class="mono" font-size="10" fill="#71717A">UPDATED 12-21</text>
     <line x1="32" y1="328.0" x2="508" y2="328.0" stroke="#EEF2F6" stroke-width="1"/>
     <line x1="32" y1="272.0" x2="508" y2="272.0" stroke="#EEF2F6" stroke-width="1" stroke-dasharray="3 5"/>
     <line x1="32" y1="216.0" x2="508" y2="216.0" stroke="#EEF2F6" stroke-width="1" stroke-dasharray="3 5"/>
