@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="376" viewBox="0 0 860 376" role="img" aria-labelledby="t d">
   <title id="t">GitHub 数据概览 · @fysfqyl</title>
-  <desc id="d">过去一年 67 次贡献，当前连续 0 天，59 次提交，获得 0 颗星。</desc>
+  <desc id="d">过去一年 67 次贡献，当前连续 1 天，59 次提交，获得 0 颗星。</desc>
   <defs>
     <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#FFFFFF"/>
@@ -43,7 +43,7 @@
     <rect x="376" y="20" width="28" height="28" rx="9" fill="#FFF7ED"/>
     <g transform="translate(383,27)" fill="none" stroke="#EA580C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 1.2C7.7 3.7 10.9 5.1 10.9 8.7A3.9 3.9 0 0 1 3.1 8.7C3.1 6.6 4.3 5.6 5 4.4C5.4 5.6 6 6.2 6.8 6.4C6.6 4.6 6.6 2.8 7 1.2Z"/></g>
     <text x="241" y="35" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#71717A">CURRENT STREAK</text>
-    <text x="241" y="74" class="sans" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#09090B">0<tspan dx="5" font-size="13" font-weight="500" fill="#71717A" letter-spacing="0">天</tspan></text>
+    <text x="241" y="74" class="sans" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#09090B">1<tspan dx="5" font-size="13" font-weight="500" fill="#71717A" letter-spacing="0">天</tspan></text>
     <text x="241" y="96" class="sans" font-size="11.5" fill="#71717A">最长连续 2 天</text>
   </g>
   <g class="rise" style="animation-delay:0.19s">
@@ -69,7 +69,7 @@
     <text x="50" y="157" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#71717A">CONTRIBUTION TREND</text>
     <text x="28" y="184" class="sans" font-size="15.5" font-weight="700" fill="#09090B">近一年每周贡献</text>
     <rect x="404" y="144" width="108" height="22" rx="11" fill="#F8FAFC" stroke="#EEF2F6"/>
-    <text x="458" y="159" text-anchor="middle" class="mono" font-size="10" fill="#71717A">UPDATED 12-21</text>
+    <text x="458" y="159" text-anchor="middle" class="mono" font-size="10" fill="#71717A">UPDATED 12-22</text>
     <line x1="32" y1="328.0" x2="508" y2="328.0" stroke="#EEF2F6" stroke-width="1"/>
     <line x1="32" y1="272.0" x2="508" y2="272.0" stroke="#EEF2F6" stroke-width="1" stroke-dasharray="3 5"/>
     <line x1="32" y1="216.0" x2="508" y2="216.0" stroke="#EEF2F6" stroke-width="1" stroke-dasharray="3 5"/>
@@ -126,8 +126,8 @@
       <rect x="464.8" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
       <rect x="473.8" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
       <rect class="grow" style="animation-delay:1.100s" x="482.8" y="247.4" width="5.6" height="80.6" rx="2.8" fill="url(#barFill)"/>
-      <rect class="grow" style="animation-delay:1.112s" x="491.7" y="283.2" width="5.6" height="44.8" rx="2.8" fill="url(#barFill)"/>
-      <rect x="500.7" y="325.0" width="5.6" height="3" rx="1.5" fill="#EEF2F6"/>
+      <rect class="grow" style="animation-delay:1.112s" x="491.7" y="287.7" width="5.6" height="40.3" rx="2.8" fill="url(#barFill)"/>
+      <rect class="grow" style="animation-delay:1.124s" x="500.7" y="323.5" width="5.6" height="4.5" rx="2.8" fill="url(#barFill)"/>
     </g>
     <text x="54.5" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Jan</text>
     <text x="90.4" y="348.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Feb</text>
